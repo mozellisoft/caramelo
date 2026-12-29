@@ -17,48 +17,48 @@
      "num": 2,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 38,
-     "dif": 21
+     "itens": 36,
+     "dif": 11
     },
     {
      "id": "cozinha-3",
      "num": 3,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 50,
-     "dif": 22
+     "itens": 44,
+     "dif": 23
     },
     {
      "id": "cozinha-4",
      "num": 4,
      "modo": "achar",
      "luz": "dia",
-     "itens": 65,
-     "dif": 26
+     "itens": 53,
+     "dif": 23
     },
     {
      "id": "cozinha-5",
      "num": 5,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 63,
-     "dif": 40
+     "itens": 49,
+     "dif": 36
     },
     {
      "id": "cozinha-6",
      "num": 6,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 67,
-     "dif": 32
+     "itens": 47,
+     "dif": 41
     },
     {
      "id": "cozinha-7",
      "num": 7,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 71,
-     "dif": 46
+     "itens": 45,
+     "dif": 42
     },
     {
      "id": "cozinha-8",
@@ -66,40 +66,40 @@
      "modo": "achar",
      "luz": "noite",
      "lanterna": 1,
-     "itens": 68,
-     "dif": 44
+     "itens": 46,
+     "dif": 40
     },
     {
      "id": "cozinha-9",
      "num": 9,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 65,
-     "dif": 37
+     "itens": 50,
+     "dif": 36
     },
     {
      "id": "cozinha-10",
      "num": 10,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 69,
-     "dif": 47
+     "itens": 52,
+     "dif": 32
     },
     {
      "id": "cozinha-11",
      "num": 11,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 75,
-     "dif": 48
+     "itens": 48,
+     "dif": 42
     },
     {
      "id": "cozinha-12",
      "num": 12,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 70,
-     "dif": 66
+     "itens": 48,
+     "dif": 71
     }
    ]
   },
@@ -112,24 +112,24 @@
      "num": 1,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 70,
-     "dif": 45
+     "itens": 40,
+     "dif": 48
     },
     {
      "id": "quarto-2",
      "num": 2,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 75,
-     "dif": 47
+     "itens": 36,
+     "dif": 46
     },
     {
      "id": "quarto-3",
      "num": 3,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 74,
-     "dif": 49
+     "itens": 33,
+     "dif": 48
     },
     {
      "id": "quarto-4",
@@ -137,32 +137,32 @@
      "modo": "achar",
      "luz": "dia",
      "sombras": 1,
-     "itens": 66,
-     "dif": 40
+     "itens": 50,
+     "dif": 37
     },
     {
      "id": "quarto-5",
      "num": 5,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 74,
-     "dif": 54
+     "itens": 34,
+     "dif": 51
     },
     {
      "id": "quarto-6",
      "num": 6,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 69,
-     "dif": 48
+     "itens": 66,
+     "dif": 51
     },
     {
      "id": "quarto-7",
      "num": 7,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 74,
-     "dif": 56
+     "itens": 34,
+     "dif": 55
     },
     {
      "id": "quarto-8",
@@ -170,40 +170,40 @@
      "modo": "achar",
      "luz": "noite",
      "lanterna": 1,
-     "itens": 69,
-     "dif": 41
+     "itens": 46,
+     "dif": 37
     },
     {
      "id": "quarto-9",
      "num": 9,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 68,
-     "dif": 53
+     "itens": 39,
+     "dif": 43
     },
     {
      "id": "quarto-10",
      "num": 10,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 81,
-     "dif": 52
+     "itens": 46,
+     "dif": 53
     },
     {
      "id": "quarto-11",
      "num": 11,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 75,
-     "dif": 59
+     "itens": 40,
+     "dif": 58
     },
     {
      "id": "quarto-12",
      "num": 12,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 65,
-     "dif": 75
+     "itens": 60,
+     "dif": 73
     }
    ]
   },
@@ -216,56 +216,56 @@
      "num": 1,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 70,
-     "dif": 43
+     "itens": 48,
+     "dif": 41
     },
     {
      "id": "sala-2",
      "num": 2,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 68,
-     "dif": 55
+     "itens": 42,
+     "dif": 45
     },
     {
      "id": "sala-3",
      "num": 3,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 81,
-     "dif": 50
+     "itens": 47,
+     "dif": 51
     },
     {
      "id": "sala-4",
      "num": 4,
      "modo": "achar",
      "luz": "dia",
-     "itens": 67,
-     "dif": 29
+     "itens": 51,
+     "dif": 26
     },
     {
      "id": "sala-5",
      "num": 5,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 68,
-     "dif": 52
+     "itens": 39,
+     "dif": 47
     },
     {
      "id": "sala-6",
      "num": 6,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 85,
-     "dif": 55
+     "itens": 68,
+     "dif": 52
     },
     {
      "id": "sala-7",
      "num": 7,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 71,
-     "dif": 58
+     "itens": 55,
+     "dif": 61
     },
     {
      "id": "sala-8",
@@ -273,40 +273,40 @@
      "modo": "achar",
      "luz": "noite",
      "lanterna": 1,
-     "itens": 70,
-     "dif": 45
+     "itens": 50,
+     "dif": 39
     },
     {
      "id": "sala-9",
      "num": 9,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 81,
-     "dif": 51
+     "itens": 48,
+     "dif": 54
     },
     {
      "id": "sala-10",
      "num": 10,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 76,
-     "dif": 60
+     "itens": 43,
+     "dif": 50
     },
     {
      "id": "sala-11",
      "num": 11,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 72,
-     "dif": 60
+     "itens": 53,
+     "dif": 56
     },
     {
      "id": "sala-12",
      "num": 12,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 82,
-     "dif": 70
+     "itens": 72,
+     "dif": 74
     }
    ]
   },
@@ -319,24 +319,24 @@
      "num": 1,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 70,
-     "dif": 46
+     "itens": 43,
+     "dif": 43
     },
     {
      "id": "petshop-2",
      "num": 2,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 75,
-     "dif": 47
+     "itens": 44,
+     "dif": 49
     },
     {
      "id": "petshop-3",
      "num": 3,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 75,
-     "dif": 60
+     "itens": 44,
+     "dif": 57
     },
     {
      "id": "petshop-4",
@@ -344,32 +344,32 @@
      "modo": "achar",
      "luz": "dia",
      "sombras": 1,
-     "itens": 68,
-     "dif": 41
+     "itens": 47,
+     "dif": 35
     },
     {
      "id": "petshop-5",
      "num": 5,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 77,
-     "dif": 48
+     "itens": 48,
+     "dif": 49
     },
     {
      "id": "petshop-6",
      "num": 6,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 82,
-     "dif": 56
+     "itens": 70,
+     "dif": 49
     },
     {
      "id": "petshop-7",
      "num": 7,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 72,
-     "dif": 55
+     "itens": 55,
+     "dif": 54
     },
     {
      "id": "petshop-8",
@@ -377,40 +377,40 @@
      "modo": "achar",
      "luz": "noite",
      "lanterna": 1,
-     "itens": 71,
-     "dif": 44
+     "itens": 44,
+     "dif": 38
     },
     {
      "id": "petshop-9",
      "num": 9,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 77,
-     "dif": 50
+     "itens": 48,
+     "dif": 55
     },
     {
      "id": "petshop-10",
      "num": 10,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 71,
-     "dif": 56
+     "itens": 39,
+     "dif": 55
     },
     {
      "id": "petshop-11",
      "num": 11,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 90,
-     "dif": 60
+     "itens": 56,
+     "dif": 59
     },
     {
      "id": "petshop-12",
      "num": 12,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 85,
-     "dif": 69
+     "itens": 64,
+     "dif": 74
     }
    ]
   },
@@ -423,47 +423,47 @@
      "num": 1,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 68,
-     "dif": 55
+     "itens": 41,
+     "dif": 53
     },
     {
      "id": "banheiro-2",
      "num": 2,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 74,
-     "dif": 55
+     "itens": 38,
+     "dif": 54
     },
     {
      "id": "banheiro-3",
      "num": 3,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 60,
-     "dif": 56
+     "itens": 50,
+     "dif": 57
     },
     {
      "id": "banheiro-4",
      "num": 4,
      "modo": "achar",
      "luz": "dia",
-     "itens": 69,
-     "dif": 28
+     "itens": 42,
+     "dif": 26
     },
     {
      "id": "banheiro-5",
      "num": 5,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 69,
-     "dif": 57
+     "itens": 40,
+     "dif": 50
     },
     {
      "id": "banheiro-6",
      "num": 6,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 64,
+     "itens": 56,
      "dif": 61
     },
     {
@@ -471,8 +471,8 @@
      "num": 7,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 68,
-     "dif": 63
+     "itens": 51,
+     "dif": 67
     },
     {
      "id": "banheiro-8",
@@ -480,40 +480,40 @@
      "modo": "achar",
      "luz": "noite",
      "lanterna": 1,
-     "itens": 64,
-     "dif": 45
+     "itens": 39,
+     "dif": 35
     },
     {
      "id": "banheiro-9",
      "num": 9,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 55,
-     "dif": 57
+     "itens": 50,
+     "dif": 52
     },
     {
      "id": "banheiro-10",
      "num": 10,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 69,
-     "dif": 63
+     "itens": 48,
+     "dif": 62
     },
     {
      "id": "banheiro-11",
      "num": 11,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 62,
-     "dif": 70
+     "itens": 47,
+     "dif": 65
     },
     {
      "id": "banheiro-12",
      "num": 12,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 63,
-     "dif": 71
+     "itens": 52,
+     "dif": 73
     }
    ]
   },
@@ -526,24 +526,24 @@
      "num": 1,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 80,
-     "dif": 55
+     "itens": 37,
+     "dif": 56
     },
     {
      "id": "brinquedos-2",
      "num": 2,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 79,
-     "dif": 60
+     "itens": 38,
+     "dif": 53
     },
     {
      "id": "brinquedos-3",
      "num": 3,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 84,
-     "dif": 65
+     "itens": 58,
+     "dif": 64
     },
     {
      "id": "brinquedos-4",
@@ -551,32 +551,32 @@
      "modo": "achar",
      "luz": "dia",
      "sombras": 1,
-     "itens": 70,
-     "dif": 44
+     "itens": 50,
+     "dif": 40
     },
     {
      "id": "brinquedos-5",
      "num": 5,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 70,
-     "dif": 54
+     "itens": 40,
+     "dif": 53
     },
     {
      "id": "brinquedos-6",
      "num": 6,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 101,
-     "dif": 61
+     "itens": 75,
+     "dif": 59
     },
     {
      "id": "brinquedos-7",
      "num": 7,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 82,
-     "dif": 62
+     "itens": 55,
+     "dif": 60
     },
     {
      "id": "brinquedos-8",
@@ -584,40 +584,40 @@
      "modo": "achar",
      "luz": "noite",
      "lanterna": 1,
-     "itens": 74,
-     "dif": 45
+     "itens": 41,
+     "dif": 36
     },
     {
      "id": "brinquedos-9",
      "num": 9,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 84,
-     "dif": 60
+     "itens": 57,
+     "dif": 57
     },
     {
      "id": "brinquedos-10",
      "num": 10,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 91,
-     "dif": 62
+     "itens": 57,
+     "dif": 58
     },
     {
      "id": "brinquedos-11",
      "num": 11,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 78,
-     "dif": 66
+     "itens": 50,
+     "dif": 60
     },
     {
      "id": "brinquedos-12",
      "num": 12,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 89,
-     "dif": 71
+     "itens": 53,
+     "dif": 68
     }
    ]
   },
@@ -630,56 +630,56 @@
      "num": 1,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 75,
-     "dif": 48
+     "itens": 45,
+     "dif": 51
     },
     {
      "id": "escola-2",
      "num": 2,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 90,
-     "dif": 60
+     "itens": 44,
+     "dif": 55
     },
     {
      "id": "escola-3",
      "num": 3,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 79,
-     "dif": 64
+     "itens": 56,
+     "dif": 59
     },
     {
      "id": "escola-4",
      "num": 4,
      "modo": "achar",
      "luz": "dia",
-     "itens": 69,
-     "dif": 31
+     "itens": 54,
+     "dif": 29
     },
     {
      "id": "escola-5",
      "num": 5,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 87,
-     "dif": 67
+     "itens": 46,
+     "dif": 56
     },
     {
      "id": "escola-6",
      "num": 6,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 100,
-     "dif": 63
+     "itens": 72,
+     "dif": 56
     },
     {
      "id": "escola-7",
      "num": 7,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 76,
-     "dif": 67
+     "itens": 57,
+     "dif": 58
     },
     {
      "id": "escola-8",
@@ -687,40 +687,40 @@
      "modo": "achar",
      "luz": "noite",
      "lanterna": 1,
-     "itens": 75,
-     "dif": 45
+     "itens": 52,
+     "dif": 44
     },
     {
      "id": "escola-9",
      "num": 9,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 84,
-     "dif": 59
+     "itens": 55,
+     "dif": 62
     },
     {
      "id": "escola-10",
      "num": 10,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 79,
-     "dif": 56
+     "itens": 60,
+     "dif": 66
     },
     {
      "id": "escola-11",
      "num": 11,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 86,
-     "dif": 65
+     "itens": 64,
+     "dif": 69
     },
     {
      "id": "escola-12",
      "num": 12,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 98,
-     "dif": 72
+     "itens": 69,
+     "dif": 73
     }
    ]
   },
@@ -733,24 +733,24 @@
      "num": 1,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 85,
-     "dif": 55
+     "itens": 52,
+     "dif": 50
     },
     {
      "id": "quintal-2",
      "num": 2,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 91,
-     "dif": 58
+     "itens": 68,
+     "dif": 54
     },
     {
      "id": "quintal-3",
      "num": 3,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 90,
-     "dif": 60
+     "itens": 64,
+     "dif": 62
     },
     {
      "id": "quintal-4",
@@ -758,32 +758,32 @@
      "modo": "achar",
      "luz": "dia",
      "sombras": 1,
-     "itens": 73,
-     "dif": 46
+     "itens": 60,
+     "dif": 42
     },
     {
      "id": "quintal-5",
      "num": 5,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 97,
-     "dif": 58
+     "itens": 69,
+     "dif": 55
     },
     {
      "id": "quintal-6",
      "num": 6,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 97,
-     "dif": 62
+     "itens": 78,
+     "dif": 60
     },
     {
      "id": "quintal-7",
      "num": 7,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 103,
-     "dif": 66
+     "itens": 62,
+     "dif": 60
     },
     {
      "id": "quintal-8",
@@ -791,40 +791,40 @@
      "modo": "achar",
      "luz": "noite",
      "lanterna": 1,
-     "itens": 77,
-     "dif": 47
+     "itens": 57,
+     "dif": 42
     },
     {
      "id": "quintal-9",
      "num": 9,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 94,
-     "dif": 63
+     "itens": 67,
+     "dif": 54
     },
     {
      "id": "quintal-10",
      "num": 10,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 94,
-     "dif": 67
+     "itens": 70,
+     "dif": 66
     },
     {
      "id": "quintal-11",
      "num": 11,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 108,
-     "dif": 65
+     "itens": 75,
+     "dif": 62
     },
     {
      "id": "quintal-12",
      "num": 12,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 102,
-     "dif": 76
+     "itens": 77,
+     "dif": 69
     }
    ]
   },
@@ -837,56 +837,56 @@
      "num": 1,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 85,
-     "dif": 46
+     "itens": 52,
+     "dif": 50
     },
     {
      "id": "futebol-2",
      "num": 2,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 91,
-     "dif": 57
+     "itens": 63,
+     "dif": 56
     },
     {
      "id": "futebol-3",
      "num": 3,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 99,
-     "dif": 63
+     "itens": 67,
+     "dif": 54
     },
     {
      "id": "futebol-4",
      "num": 4,
      "modo": "achar",
      "luz": "dia",
-     "itens": 74,
-     "dif": 32
+     "itens": 59,
+     "dif": 31
     },
     {
      "id": "futebol-5",
      "num": 5,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 97,
-     "dif": 56
+     "itens": 67,
+     "dif": 58
     },
     {
      "id": "futebol-6",
      "num": 6,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 95,
-     "dif": 57
+     "itens": 86,
+     "dif": 56
     },
     {
      "id": "futebol-7",
      "num": 7,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 111,
-     "dif": 71
+     "itens": 85,
+     "dif": 69
     },
     {
      "id": "futebol-8",
@@ -894,15 +894,15 @@
      "modo": "achar",
      "luz": "noite",
      "lanterna": 1,
-     "itens": 78,
-     "dif": 49
+     "itens": 60,
+     "dif": 42
     },
     {
      "id": "futebol-9",
      "num": 9,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 100,
+     "itens": 70,
      "dif": 62
     },
     {
@@ -910,24 +910,24 @@
      "num": 10,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 106,
-     "dif": 65
+     "itens": 74,
+     "dif": 63
     },
     {
      "id": "futebol-11",
      "num": 11,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 115,
-     "dif": 67
+     "itens": 75,
+     "dif": 69
     },
     {
      "id": "futebol-12",
      "num": 12,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 105,
-     "dif": 76
+     "itens": 67,
+     "dif": 72
     }
    ]
   },
@@ -940,24 +940,24 @@
      "num": 1,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 85,
-     "dif": 59
+     "itens": 51,
+     "dif": 52
     },
     {
      "id": "praia-2",
      "num": 2,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 91,
-     "dif": 58
+     "itens": 52,
+     "dif": 53
     },
     {
      "id": "praia-3",
      "num": 3,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 99,
-     "dif": 58
+     "itens": 55,
+     "dif": 62
     },
     {
      "id": "praia-4",
@@ -965,23 +965,23 @@
      "modo": "achar",
      "luz": "dia",
      "sombras": 1,
-     "itens": 75,
-     "dif": 46
+     "itens": 50,
+     "dif": 38
     },
     {
      "id": "praia-5",
      "num": 5,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 96,
-     "dif": 66
+     "itens": 55,
+     "dif": 50
     },
     {
      "id": "praia-6",
      "num": 6,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 103,
+     "itens": 82,
      "dif": 64
     },
     {
@@ -989,7 +989,7 @@
      "num": 7,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 104,
+     "itens": 73,
      "dif": 61
     },
     {
@@ -998,23 +998,23 @@
      "modo": "achar",
      "luz": "noite",
      "lanterna": 1,
-     "itens": 79,
-     "dif": 47
+     "itens": 53,
+     "dif": 41
     },
     {
      "id": "praia-9",
      "num": 9,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 100,
-     "dif": 62
+     "itens": 64,
+     "dif": 61
     },
     {
      "id": "praia-10",
      "num": 10,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 101,
+     "itens": 55,
      "dif": 60
     },
     {
@@ -1022,16 +1022,16 @@
      "num": 11,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 115,
-     "dif": 69
+     "itens": 65,
+     "dif": 64
     },
     {
      "id": "praia-12",
      "num": 12,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 97,
-     "dif": 72
+     "itens": 65,
+     "dif": 67
     }
    ]
   },
@@ -1044,56 +1044,56 @@
      "num": 1,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 91,
-     "dif": 52
+     "itens": 52,
+     "dif": 40
     },
     {
      "id": "padaria-2",
      "num": 2,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 97,
-     "dif": 59
+     "itens": 64,
+     "dif": 58
     },
     {
      "id": "padaria-3",
      "num": 3,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 90,
-     "dif": 53
+     "itens": 64,
+     "dif": 61
     },
     {
      "id": "padaria-4",
      "num": 4,
      "modo": "achar",
      "luz": "dia",
-     "itens": 76,
-     "dif": 35
+     "itens": 54,
+     "dif": 28
     },
     {
      "id": "padaria-5",
      "num": 5,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 95,
-     "dif": 59
+     "itens": 62,
+     "dif": 54
     },
     {
      "id": "padaria-6",
      "num": 6,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 101,
-     "dif": 60
+     "itens": 73,
+     "dif": 64
     },
     {
      "id": "padaria-7",
      "num": 7,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 78,
-     "dif": 62
+     "itens": 71,
+     "dif": 55
     },
     {
      "id": "padaria-8",
@@ -1101,40 +1101,40 @@
      "modo": "achar",
      "luz": "noite",
      "lanterna": 1,
-     "itens": 81,
-     "dif": 47
+     "itens": 56,
+     "dif": 41
     },
     {
      "id": "padaria-9",
      "num": 9,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 82,
-     "dif": 60
+     "itens": 64,
+     "dif": 61
     },
     {
      "id": "padaria-10",
      "num": 10,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 82,
-     "dif": 56
+     "itens": 77,
+     "dif": 62
     },
     {
      "id": "padaria-11",
      "num": 11,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 95,
-     "dif": 64
+     "itens": 81,
+     "dif": 63
     },
     {
      "id": "padaria-12",
      "num": 12,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 94,
-     "dif": 77
+     "itens": 83,
+     "dif": 72
     }
    ]
   },
@@ -1147,24 +1147,24 @@
      "num": 1,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 93,
-     "dif": 57
+     "itens": 44,
+     "dif": 48
     },
     {
      "id": "garagem-2",
      "num": 2,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 97,
-     "dif": 58
+     "itens": 57,
+     "dif": 53
     },
     {
      "id": "garagem-3",
      "num": 3,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 105,
-     "dif": 56
+     "itens": 59,
+     "dif": 59
     },
     {
      "id": "garagem-4",
@@ -1172,32 +1172,32 @@
      "modo": "achar",
      "luz": "dia",
      "sombras": 1,
-     "itens": 77,
-     "dif": 45
+     "itens": 50,
+     "dif": 40
     },
     {
      "id": "garagem-5",
      "num": 5,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 97,
-     "dif": 58
+     "itens": 54,
+     "dif": 59
     },
     {
      "id": "garagem-6",
      "num": 6,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 114,
-     "dif": 67
+     "itens": 72,
+     "dif": 53
     },
     {
      "id": "garagem-7",
      "num": 7,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 107,
-     "dif": 67
+     "itens": 59,
+     "dif": 57
     },
     {
      "id": "garagem-8",
@@ -1205,23 +1205,23 @@
      "modo": "achar",
      "luz": "noite",
      "lanterna": 1,
-     "itens": 82,
-     "dif": 49
+     "itens": 54,
+     "dif": 41
     },
     {
      "id": "garagem-9",
      "num": 9,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 113,
-     "dif": 62
+     "itens": 66,
+     "dif": 54
     },
     {
      "id": "garagem-10",
      "num": 10,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 109,
+     "itens": 64,
      "dif": 64
     },
     {
@@ -1229,16 +1229,16 @@
      "num": 11,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 110,
-     "dif": 63
+     "itens": 59,
+     "dif": 59
     },
     {
      "id": "garagem-12",
      "num": 12,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 108,
-     "dif": 76
+     "itens": 74,
+     "dif": 69
     }
    ]
   },
@@ -1251,7 +1251,7 @@
      "num": 1,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 79,
+     "itens": 37,
      "dif": 60
     },
     {
@@ -1259,48 +1259,48 @@
      "num": 2,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 91,
-     "dif": 61
+     "itens": 56,
+     "dif": 57
     },
     {
      "id": "atelie-3",
      "num": 3,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 76,
-     "dif": 60
+     "itens": 57,
+     "dif": 67
     },
     {
      "id": "atelie-4",
      "num": 4,
      "modo": "achar",
      "luz": "dia",
-     "itens": 78,
-     "dif": 37
+     "itens": 47,
+     "dif": 25
     },
     {
      "id": "atelie-5",
      "num": 5,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 85,
-     "dif": 62
+     "itens": 56,
+     "dif": 61
     },
     {
      "id": "atelie-6",
      "num": 6,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 95,
-     "dif": 69
+     "itens": 58,
+     "dif": 58
     },
     {
      "id": "atelie-7",
      "num": 7,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 73,
-     "dif": 58
+     "itens": 58,
+     "dif": 59
     },
     {
      "id": "atelie-8",
@@ -1308,15 +1308,15 @@
      "modo": "achar",
      "luz": "noite",
      "lanterna": 1,
-     "itens": 83,
-     "dif": 50
+     "itens": 44,
+     "dif": 39
     },
     {
      "id": "atelie-9",
      "num": 9,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 91,
+     "itens": 67,
      "dif": 61
     },
     {
@@ -1324,23 +1324,23 @@
      "num": 10,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 73,
-     "dif": 64
+     "itens": 66,
+     "dif": 59
     },
     {
      "id": "atelie-11",
      "num": 11,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 87,
-     "dif": 64
+     "itens": 68,
+     "dif": 68
     },
     {
      "id": "atelie-12",
      "num": 12,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 78,
+     "itens": 66,
      "dif": 77
     }
    ]
@@ -1354,23 +1354,23 @@
      "num": 1,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 95,
-     "dif": 56
+     "itens": 52,
+     "dif": 64
     },
     {
      "id": "camping-2",
      "num": 2,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 102,
-     "dif": 68
+     "itens": 64,
+     "dif": 59
     },
     {
      "id": "camping-3",
      "num": 3,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 104,
+     "itens": 67,
      "dif": 62
     },
     {
@@ -1379,31 +1379,31 @@
      "modo": "achar",
      "luz": "dia",
      "sombras": 1,
-     "itens": 80,
-     "dif": 50
+     "itens": 59,
+     "dif": 43
     },
     {
      "id": "camping-5",
      "num": 5,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 108,
-     "dif": 62
+     "itens": 58,
+     "dif": 60
     },
     {
      "id": "camping-6",
      "num": 6,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 94,
-     "dif": 62
+     "itens": 67,
+     "dif": 66
     },
     {
      "id": "camping-7",
      "num": 7,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 114,
+     "itens": 72,
      "dif": 67
     },
     {
@@ -1412,40 +1412,40 @@
      "modo": "achar",
      "luz": "noite",
      "lanterna": 1,
-     "itens": 85,
-     "dif": 49
+     "itens": 57,
+     "dif": 42
     },
     {
      "id": "camping-9",
      "num": 9,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 111,
-     "dif": 61
+     "itens": 67,
+     "dif": 68
     },
     {
      "id": "camping-10",
      "num": 10,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 109,
-     "dif": 65
+     "itens": 66,
+     "dif": 69
     },
     {
      "id": "camping-11",
      "num": 11,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 113,
-     "dif": 70
+     "itens": 77,
+     "dif": 60
     },
     {
      "id": "camping-12",
      "num": 12,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 91,
-     "dif": 77
+     "itens": 66,
+     "dif": 73
     }
    ]
   },
@@ -1458,15 +1458,15 @@
      "num": 1,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 95,
-     "dif": 64
+     "itens": 39,
+     "dif": 60
     },
     {
      "id": "feira-2",
      "num": 2,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 102,
+     "itens": 46,
      "dif": 63
     },
     {
@@ -1474,40 +1474,40 @@
      "num": 3,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 103,
-     "dif": 67
+     "itens": 48,
+     "dif": 59
     },
     {
      "id": "feira-4",
      "num": 4,
      "modo": "achar",
      "luz": "dia",
-     "itens": 81,
-     "dif": 35
+     "itens": 47,
+     "dif": 31
     },
     {
      "id": "feira-5",
      "num": 5,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 86,
-     "dif": 66
+     "itens": 46,
+     "dif": 58
     },
     {
      "id": "feira-6",
      "num": 6,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 112,
-     "dif": 68
+     "itens": 52,
+     "dif": 59
     },
     {
      "id": "feira-7",
      "num": 7,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 102,
-     "dif": 65
+     "itens": 53,
+     "dif": 54
     },
     {
      "id": "feira-8",
@@ -1515,31 +1515,31 @@
      "modo": "achar",
      "luz": "noite",
      "lanterna": 1,
-     "itens": 86,
-     "dif": 51
+     "itens": 43,
+     "dif": 41
     },
     {
      "id": "feira-9",
      "num": 9,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 110,
-     "dif": 62
+     "itens": 63,
+     "dif": 65
     },
     {
      "id": "feira-10",
      "num": 10,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 91,
-     "dif": 60
+     "itens": 56,
+     "dif": 62
     },
     {
      "id": "feira-11",
      "num": 11,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 100,
+     "itens": 62,
      "dif": 63
     },
     {
@@ -1547,8 +1547,8 @@
      "num": 12,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 104,
-     "dif": 79
+     "itens": 54,
+     "dif": 72
     }
    ]
   },
@@ -1561,24 +1561,24 @@
      "num": 1,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 75,
-     "dif": 59
+     "itens": 36,
+     "dif": 64
     },
     {
      "id": "junina-2",
      "num": 2,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 82,
-     "dif": 57
+     "itens": 52,
+     "dif": 58
     },
     {
      "id": "junina-3",
      "num": 3,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 79,
-     "dif": 61
+     "itens": 59,
+     "dif": 58
     },
     {
      "id": "junina-4",
@@ -1586,32 +1586,32 @@
      "modo": "achar",
      "luz": "dia",
      "sombras": 1,
-     "itens": 79,
-     "dif": 49
+     "itens": 39,
+     "dif": 42
     },
     {
      "id": "junina-5",
      "num": 5,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 76,
-     "dif": 63
+     "itens": 51,
+     "dif": 59
     },
     {
      "id": "junina-6",
      "num": 6,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 82,
-     "dif": 68
+     "itens": 59,
+     "dif": 63
     },
     {
      "id": "junina-7",
      "num": 7,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 69,
-     "dif": 64
+     "itens": 59,
+     "dif": 65
     },
     {
      "id": "junina-8",
@@ -1619,40 +1619,40 @@
      "modo": "achar",
      "luz": "noite",
      "lanterna": 1,
-     "itens": 73,
-     "dif": 52
+     "itens": 40,
+     "dif": 39
     },
     {
      "id": "junina-9",
      "num": 9,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 76,
-     "dif": 69
+     "itens": 58,
+     "dif": 64
     },
     {
      "id": "junina-10",
      "num": 10,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 71,
-     "dif": 68
+     "itens": 61,
+     "dif": 70
     },
     {
      "id": "junina-11",
      "num": 11,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 90,
-     "dif": 66
+     "itens": 56,
+     "dif": 62
     },
     {
      "id": "junina-12",
      "num": 12,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 81,
-     "dif": 76
+     "itens": 61,
+     "dif": 74
     }
    ]
   },
@@ -1665,56 +1665,56 @@
      "num": 1,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 85,
-     "dif": 61
+     "itens": 52,
+     "dif": 57
     },
     {
      "id": "vovo-2",
      "num": 2,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 99,
-     "dif": 65
+     "itens": 68,
+     "dif": 64
     },
     {
      "id": "vovo-3",
      "num": 3,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 103,
-     "dif": 65
+     "itens": 78,
+     "dif": 61
     },
     {
      "id": "vovo-4",
      "num": 4,
      "modo": "achar",
      "luz": "dia",
-     "itens": 83,
-     "dif": 38
+     "itens": 50,
+     "dif": 28
     },
     {
      "id": "vovo-5",
      "num": 5,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 94,
-     "dif": 67
+     "itens": 71,
+     "dif": 66
     },
     {
      "id": "vovo-6",
      "num": 6,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 108,
-     "dif": 67
+     "itens": 68,
+     "dif": 61
     },
     {
      "id": "vovo-7",
      "num": 7,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 94,
-     "dif": 67
+     "itens": 67,
+     "dif": 72
     },
     {
      "id": "vovo-8",
@@ -1722,15 +1722,15 @@
      "modo": "achar",
      "luz": "noite",
      "lanterna": 1,
-     "itens": 88,
-     "dif": 51
+     "itens": 51,
+     "dif": 42
     },
     {
      "id": "vovo-9",
      "num": 9,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 92,
+     "itens": 72,
      "dif": 59
     },
     {
@@ -1738,24 +1738,24 @@
      "num": 10,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 106,
-     "dif": 71
+     "itens": 73,
+     "dif": 67
     },
     {
      "id": "vovo-11",
      "num": 11,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 103,
-     "dif": 71
+     "itens": 65,
+     "dif": 66
     },
     {
      "id": "vovo-12",
      "num": 12,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 103,
-     "dif": 85
+     "itens": 71,
+     "dif": 76
     }
    ]
   },
@@ -1768,7 +1768,7 @@
      "num": 1,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 95,
+     "itens": 48,
      "dif": 59
     },
     {
@@ -1776,16 +1776,16 @@
      "num": 2,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 102,
-     "dif": 65
+     "itens": 61,
+     "dif": 61
     },
     {
      "id": "carnaval-3",
      "num": 3,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 111,
-     "dif": 59
+     "itens": 72,
+     "dif": 64
     },
     {
      "id": "carnaval-4",
@@ -1793,32 +1793,32 @@
      "modo": "achar",
      "luz": "dia",
      "sombras": 1,
-     "itens": 84,
-     "dif": 50
+     "itens": 51,
+     "dif": 41
     },
     {
      "id": "carnaval-5",
      "num": 5,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 109,
-     "dif": 61
+     "itens": 59,
+     "dif": 57
     },
     {
      "id": "carnaval-6",
      "num": 6,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 102,
-     "dif": 69
+     "itens": 70,
+     "dif": 60
     },
     {
      "id": "carnaval-7",
      "num": 7,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 124,
-     "dif": 69
+     "itens": 62,
+     "dif": 61
     },
     {
      "id": "carnaval-8",
@@ -1826,40 +1826,40 @@
      "modo": "achar",
      "luz": "noite",
      "lanterna": 1,
-     "itens": 90,
-     "dif": 53
+     "itens": 48,
+     "dif": 42
     },
     {
      "id": "carnaval-9",
      "num": 9,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 104,
-     "dif": 62
+     "itens": 66,
+     "dif": 61
     },
     {
      "id": "carnaval-10",
      "num": 10,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 120,
-     "dif": 71
+     "itens": 59,
+     "dif": 64
     },
     {
      "id": "carnaval-11",
      "num": 11,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 106,
-     "dif": 67
+     "itens": 66,
+     "dif": 59
     },
     {
      "id": "carnaval-12",
      "num": 12,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 117,
-     "dif": 81
+     "itens": 62,
+     "dif": 72
     }
    ]
   },
@@ -1872,56 +1872,56 @@
      "num": 1,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 94,
-     "dif": 59
+     "itens": 38,
+     "dif": 56
     },
     {
      "id": "natal-2",
      "num": 2,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 101,
-     "dif": 67
+     "itens": 59,
+     "dif": 58
     },
     {
      "id": "natal-3",
      "num": 3,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 91,
-     "dif": 60
+     "itens": 60,
+     "dif": 68
     },
     {
      "id": "natal-4",
      "num": 4,
      "modo": "achar",
      "luz": "dia",
-     "itens": 84,
-     "dif": 39
+     "itens": 45,
+     "dif": 28
     },
     {
      "id": "natal-5",
      "num": 5,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 89,
-     "dif": 66
+     "itens": 54,
+     "dif": 67
     },
     {
      "id": "natal-6",
      "num": 6,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 88,
-     "dif": 63
+     "itens": 53,
+     "dif": 53
     },
     {
      "id": "natal-7",
      "num": 7,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 80,
-     "dif": 67
+     "itens": 53,
+     "dif": 56
     },
     {
      "id": "natal-8",
@@ -1929,31 +1929,31 @@
      "modo": "achar",
      "luz": "noite",
      "lanterna": 1,
-     "itens": 89,
-     "dif": 53
+     "itens": 46,
+     "dif": 42
     },
     {
      "id": "natal-9",
      "num": 9,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 89,
-     "dif": 60
+     "itens": 63,
+     "dif": 59
     },
     {
      "id": "natal-10",
      "num": 10,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 89,
-     "dif": 61
+     "itens": 58,
+     "dif": 60
     },
     {
      "id": "natal-11",
      "num": 11,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 89,
+     "itens": 64,
      "dif": 62
     },
     {
@@ -1961,8 +1961,8 @@
      "num": 12,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 101,
-     "dif": 77
+     "itens": 67,
+     "dif": 76
     }
    ]
   },
@@ -1975,24 +1975,24 @@
      "num": 1,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 95,
-     "dif": 65
+     "itens": 52,
+     "dif": 56
     },
     {
      "id": "espaco-2",
      "num": 2,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 102,
-     "dif": 64
+     "itens": 62,
+     "dif": 65
     },
     {
      "id": "espaco-3",
      "num": 3,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 111,
-     "dif": 64
+     "itens": 82,
+     "dif": 65
     },
     {
      "id": "espaco-4",
@@ -2000,32 +2000,32 @@
      "modo": "achar",
      "luz": "dia",
      "sombras": 1,
-     "itens": 87,
-     "dif": 49
+     "itens": 59,
+     "dif": 47
     },
     {
      "id": "espaco-5",
      "num": 5,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 105,
-     "dif": 66
+     "itens": 74,
+     "dif": 62
     },
     {
      "id": "espaco-6",
      "num": 6,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 109,
-     "dif": 64
+     "itens": 73,
+     "dif": 62
     },
     {
      "id": "espaco-7",
      "num": 7,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 121,
-     "dif": 67
+     "itens": 79,
+     "dif": 58
     },
     {
      "id": "espaco-8",
@@ -2033,40 +2033,40 @@
      "modo": "achar",
      "luz": "noite",
      "lanterna": 1,
-     "itens": 92,
-     "dif": 55
+     "itens": 57,
+     "dif": 46
     },
     {
      "id": "espaco-9",
      "num": 9,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 113,
-     "dif": 73
+     "itens": 79,
+     "dif": 64
     },
     {
      "id": "espaco-10",
      "num": 10,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 114,
-     "dif": 68
+     "itens": 85,
+     "dif": 61
     },
     {
      "id": "espaco-11",
      "num": 11,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 127,
-     "dif": 73
+     "itens": 78,
+     "dif": 65
     },
     {
      "id": "espaco-12",
      "num": 12,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 105,
-     "dif": 81
+     "itens": 76,
+     "dif": 78
     }
    ]
   },
@@ -2079,56 +2079,56 @@
      "num": 1,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 95,
-     "dif": 66
+     "itens": 49,
+     "dif": 64
     },
     {
      "id": "mar-2",
      "num": 2,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 102,
-     "dif": 62
+     "itens": 71,
+     "dif": 63
     },
     {
      "id": "mar-3",
      "num": 3,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 111,
-     "dif": 64
+     "itens": 82,
+     "dif": 67
     },
     {
      "id": "mar-4",
      "num": 4,
      "modo": "achar",
      "luz": "dia",
-     "itens": 88,
-     "dif": 41
+     "itens": 58,
+     "dif": 33
     },
     {
      "id": "mar-5",
      "num": 5,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 109,
-     "dif": 65
+     "itens": 84,
+     "dif": 64
     },
     {
      "id": "mar-6",
      "num": 6,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 109,
-     "dif": 72
+     "itens": 81,
+     "dif": 60
     },
     {
      "id": "mar-7",
      "num": 7,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 125,
-     "dif": 62
+     "itens": 87,
+     "dif": 66
     },
     {
      "id": "mar-8",
@@ -2136,40 +2136,40 @@
      "modo": "achar",
      "luz": "noite",
      "lanterna": 1,
-     "itens": 94,
-     "dif": 56
+     "itens": 51,
+     "dif": 44
     },
     {
      "id": "mar-9",
      "num": 9,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 113,
-     "dif": 65
+     "itens": 83,
+     "dif": 63
     },
     {
      "id": "mar-10",
      "num": 10,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 120,
-     "dif": 64
+     "itens": 85,
+     "dif": 67
     },
     {
      "id": "mar-11",
      "num": 11,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 128,
-     "dif": 71
+     "itens": 79,
+     "dif": 70
     },
     {
      "id": "mar-12",
      "num": 12,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 125,
-     "dif": 84
+     "itens": 81,
+     "dif": 78
     }
    ]
   },
@@ -2182,24 +2182,24 @@
      "num": 1,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 95,
-     "dif": 58
+     "itens": 44,
+     "dif": 53
     },
     {
      "id": "castelo-2",
      "num": 2,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 102,
-     "dif": 64
+     "itens": 71,
+     "dif": 56
     },
     {
      "id": "castelo-3",
      "num": 3,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 111,
-     "dif": 68
+     "itens": 81,
+     "dif": 65
     },
     {
      "id": "castelo-4",
@@ -2207,15 +2207,15 @@
      "modo": "achar",
      "luz": "dia",
      "sombras": 1,
-     "itens": 89,
-     "dif": 54
+     "itens": 61,
+     "dif": 46
     },
     {
      "id": "castelo-5",
      "num": 5,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 109,
+     "itens": 72,
      "dif": 63
     },
     {
@@ -2223,16 +2223,16 @@
      "num": 6,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 112,
-     "dif": 68
+     "itens": 80,
+     "dif": 61
     },
     {
      "id": "castelo-7",
      "num": 7,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 123,
-     "dif": 65
+     "itens": 71,
+     "dif": 68
     },
     {
      "id": "castelo-8",
@@ -2240,23 +2240,23 @@
      "modo": "achar",
      "luz": "noite",
      "lanterna": 1,
-     "itens": 95,
-     "dif": 58
+     "itens": 62,
+     "dif": 46
     },
     {
      "id": "castelo-9",
      "num": 9,
      "modo": "arrumar",
      "luz": "tarde",
-     "itens": 113,
-     "dif": 66
+     "itens": 83,
+     "dif": 59
     },
     {
      "id": "castelo-10",
      "num": 10,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 110,
+     "itens": 77,
      "dif": 65
     },
     {
@@ -2264,16 +2264,16 @@
      "num": 11,
      "modo": "arrumar",
      "luz": "noite",
-     "itens": 126,
-     "dif": 66
+     "itens": 86,
+     "dif": 69
     },
     {
      "id": "castelo-12",
      "num": 12,
      "modo": "arrumar",
      "luz": "dia",
-     "itens": 129,
-     "dif": 84
+     "itens": 81,
+     "dif": 73
     }
    ]
   }
