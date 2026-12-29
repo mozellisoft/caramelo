@@ -1,0 +1,1240 @@
+{
+ "cenas": [
+  {
+   "id": "cozinha",
+   "nome": "Cozinha",
+   "fases": [
+    {
+     "id": "cozinha-1",
+     "num": 1,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 18,
+     "dif": 2
+    },
+    {
+     "id": "cozinha-2",
+     "num": 2,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 26,
+     "dif": 3
+    },
+    {
+     "id": "cozinha-3",
+     "num": 3,
+     "modo": "arrumar",
+     "luz": "tarde",
+     "itens": 36,
+     "dif": 4
+    },
+    {
+     "id": "cozinha-4",
+     "num": 4,
+     "modo": "achar",
+     "luz": "dia",
+     "itens": 33,
+     "dif": 19
+    },
+    {
+     "id": "cozinha-5",
+     "num": 5,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 35,
+     "dif": 10
+    },
+    {
+     "id": "cozinha-6",
+     "num": 6,
+     "modo": "arrumar",
+     "luz": "noite",
+     "itens": 45,
+     "dif": 37
+    },
+    {
+     "id": "cozinha-7",
+     "num": 7,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 56,
+     "dif": 43
+    },
+    {
+     "id": "cozinha-8",
+     "num": 8,
+     "modo": "achar",
+     "luz": "noite",
+     "lanterna": 1,
+     "itens": 35,
+     "dif": 31
+    },
+    {
+     "id": "cozinha-9",
+     "num": 9,
+     "modo": "arrumar",
+     "luz": "tarde",
+     "itens": 37,
+     "dif": 14
+    },
+    {
+     "id": "cozinha-10",
+     "num": 10,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 49,
+     "dif": 38
+    },
+    {
+     "id": "cozinha-11",
+     "num": 11,
+     "modo": "arrumar",
+     "luz": "noite",
+     "itens": 58,
+     "dif": 38
+    },
+    {
+     "id": "cozinha-12",
+     "num": 12,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 62,
+     "dif": 74
+    }
+   ]
+  },
+  {
+   "id": "quarto",
+   "nome": "Quarto",
+   "fases": [
+    {
+     "id": "quarto-1",
+     "num": 1,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 42,
+     "dif": 12
+    },
+    {
+     "id": "quarto-2",
+     "num": 2,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 47,
+     "dif": 23
+    },
+    {
+     "id": "quarto-3",
+     "num": 3,
+     "modo": "arrumar",
+     "luz": "tarde",
+     "itens": 54,
+     "dif": 40
+    },
+    {
+     "id": "quarto-4",
+     "num": 4,
+     "modo": "achar",
+     "luz": "dia",
+     "itens": 50,
+     "dif": 33
+    },
+    {
+     "id": "quarto-5",
+     "num": 5,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 51,
+     "dif": 44
+    },
+    {
+     "id": "quarto-6",
+     "num": 6,
+     "modo": "arrumar",
+     "luz": "noite",
+     "itens": 58,
+     "dif": 39
+    },
+    {
+     "id": "quarto-7",
+     "num": 7,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 64,
+     "dif": 54
+    },
+    {
+     "id": "quarto-8",
+     "num": 8,
+     "modo": "achar",
+     "luz": "noite",
+     "lanterna": 1,
+     "itens": 51,
+     "dif": 37
+    },
+    {
+     "id": "quarto-9",
+     "num": 9,
+     "modo": "arrumar",
+     "luz": "tarde",
+     "itens": 52,
+     "dif": 44
+    },
+    {
+     "id": "quarto-10",
+     "num": 10,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 60,
+     "dif": 46
+    },
+    {
+     "id": "quarto-11",
+     "num": 11,
+     "modo": "arrumar",
+     "luz": "noite",
+     "itens": 65,
+     "dif": 53
+    },
+    {
+     "id": "quarto-12",
+     "num": 12,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 68,
+     "dif": 82
+    }
+   ]
+  },
+  {
+   "id": "sala",
+   "nome": "Sala",
+   "fases": [
+    {
+     "id": "sala-1",
+     "num": 1,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 46,
+     "dif": 14
+    },
+    {
+     "id": "sala-2",
+     "num": 2,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 51,
+     "dif": 31
+    },
+    {
+     "id": "sala-3",
+     "num": 3,
+     "modo": "arrumar",
+     "luz": "tarde",
+     "itens": 58,
+     "dif": 46
+    },
+    {
+     "id": "sala-4",
+     "num": 4,
+     "modo": "achar",
+     "luz": "dia",
+     "itens": 54,
+     "dif": 31
+    },
+    {
+     "id": "sala-5",
+     "num": 5,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 55,
+     "dif": 41
+    },
+    {
+     "id": "sala-6",
+     "num": 6,
+     "modo": "arrumar",
+     "luz": "noite",
+     "itens": 61,
+     "dif": 43
+    },
+    {
+     "id": "sala-7",
+     "num": 7,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 68,
+     "dif": 38
+    },
+    {
+     "id": "sala-8",
+     "num": 8,
+     "modo": "achar",
+     "luz": "noite",
+     "lanterna": 1,
+     "itens": 55,
+     "dif": 47
+    },
+    {
+     "id": "sala-9",
+     "num": 9,
+     "modo": "arrumar",
+     "luz": "tarde",
+     "itens": 56,
+     "dif": 36
+    },
+    {
+     "id": "sala-10",
+     "num": 10,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 64,
+     "dif": 52
+    },
+    {
+     "id": "sala-11",
+     "num": 11,
+     "modo": "arrumar",
+     "luz": "noite",
+     "itens": 69,
+     "dif": 59
+    },
+    {
+     "id": "sala-12",
+     "num": 12,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 72,
+     "dif": 82
+    }
+   ]
+  },
+  {
+   "id": "banheiro",
+   "nome": "Banheiro",
+   "fases": [
+    {
+     "id": "banheiro-1",
+     "num": 1,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 50,
+     "dif": 21
+    },
+    {
+     "id": "banheiro-2",
+     "num": 2,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 55,
+     "dif": 36
+    },
+    {
+     "id": "banheiro-3",
+     "num": 3,
+     "modo": "arrumar",
+     "luz": "tarde",
+     "itens": 61,
+     "dif": 47
+    },
+    {
+     "id": "banheiro-4",
+     "num": 4,
+     "modo": "achar",
+     "luz": "dia",
+     "itens": 58,
+     "dif": 31
+    },
+    {
+     "id": "banheiro-5",
+     "num": 5,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 59,
+     "dif": 42
+    },
+    {
+     "id": "banheiro-6",
+     "num": 6,
+     "modo": "arrumar",
+     "luz": "noite",
+     "itens": 65,
+     "dif": 48
+    },
+    {
+     "id": "banheiro-7",
+     "num": 7,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 71,
+     "dif": 52
+    },
+    {
+     "id": "banheiro-8",
+     "num": 8,
+     "modo": "achar",
+     "luz": "noite",
+     "lanterna": 1,
+     "itens": 59,
+     "dif": 47
+    },
+    {
+     "id": "banheiro-9",
+     "num": 9,
+     "modo": "arrumar",
+     "luz": "tarde",
+     "itens": 60,
+     "dif": 46
+    },
+    {
+     "id": "banheiro-10",
+     "num": 10,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 68,
+     "dif": 48
+    },
+    {
+     "id": "banheiro-11",
+     "num": 11,
+     "modo": "arrumar",
+     "luz": "noite",
+     "itens": 73,
+     "dif": 65
+    },
+    {
+     "id": "banheiro-12",
+     "num": 12,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 75,
+     "dif": 87
+    }
+   ]
+  },
+  {
+   "id": "brinquedos",
+   "nome": "Brinquedoteca",
+   "fases": [
+    {
+     "id": "brinquedos-1",
+     "num": 1,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 54,
+     "dif": 31
+    },
+    {
+     "id": "brinquedos-2",
+     "num": 2,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 59,
+     "dif": 30
+    },
+    {
+     "id": "brinquedos-3",
+     "num": 3,
+     "modo": "arrumar",
+     "luz": "tarde",
+     "itens": 65,
+     "dif": 43
+    },
+    {
+     "id": "brinquedos-4",
+     "num": 4,
+     "modo": "achar",
+     "luz": "dia",
+     "itens": 61,
+     "dif": 35
+    },
+    {
+     "id": "brinquedos-5",
+     "num": 5,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 63,
+     "dif": 49
+    },
+    {
+     "id": "brinquedos-6",
+     "num": 6,
+     "modo": "arrumar",
+     "luz": "noite",
+     "itens": 69,
+     "dif": 57
+    },
+    {
+     "id": "brinquedos-7",
+     "num": 7,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 75,
+     "dif": 60
+    },
+    {
+     "id": "brinquedos-8",
+     "num": 8,
+     "modo": "achar",
+     "luz": "noite",
+     "lanterna": 1,
+     "itens": 63,
+     "dif": 49
+    },
+    {
+     "id": "brinquedos-9",
+     "num": 9,
+     "modo": "arrumar",
+     "luz": "tarde",
+     "itens": 64,
+     "dif": 43
+    },
+    {
+     "id": "brinquedos-10",
+     "num": 10,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 71,
+     "dif": 42
+    },
+    {
+     "id": "brinquedos-11",
+     "num": 11,
+     "modo": "arrumar",
+     "luz": "noite",
+     "itens": 76,
+     "dif": 62
+    },
+    {
+     "id": "brinquedos-12",
+     "num": 12,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 79,
+     "dif": 93
+    }
+   ]
+  },
+  {
+   "id": "quintal",
+   "nome": "Quintal",
+   "fases": [
+    {
+     "id": "quintal-1",
+     "num": 1,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 58,
+     "dif": 19
+    },
+    {
+     "id": "quintal-2",
+     "num": 2,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 63,
+     "dif": 37
+    },
+    {
+     "id": "quintal-3",
+     "num": 3,
+     "modo": "arrumar",
+     "luz": "tarde",
+     "itens": 69,
+     "dif": 41
+    },
+    {
+     "id": "quintal-4",
+     "num": 4,
+     "modo": "achar",
+     "luz": "dia",
+     "itens": 65,
+     "dif": 39
+    },
+    {
+     "id": "quintal-5",
+     "num": 5,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 67,
+     "dif": 51
+    },
+    {
+     "id": "quintal-6",
+     "num": 6,
+     "modo": "arrumar",
+     "luz": "noite",
+     "itens": 73,
+     "dif": 53
+    },
+    {
+     "id": "quintal-7",
+     "num": 7,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 79,
+     "dif": 57
+    },
+    {
+     "id": "quintal-8",
+     "num": 8,
+     "modo": "achar",
+     "luz": "noite",
+     "lanterna": 1,
+     "itens": 67,
+     "dif": 54
+    },
+    {
+     "id": "quintal-9",
+     "num": 9,
+     "modo": "arrumar",
+     "luz": "tarde",
+     "itens": 68,
+     "dif": 50
+    },
+    {
+     "id": "quintal-10",
+     "num": 10,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 75,
+     "dif": 57
+    },
+    {
+     "id": "quintal-11",
+     "num": 11,
+     "modo": "arrumar",
+     "luz": "noite",
+     "itens": 80,
+     "dif": 61
+    },
+    {
+     "id": "quintal-12",
+     "num": 12,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 82,
+     "dif": 93
+    }
+   ]
+  },
+  {
+   "id": "praia",
+   "nome": "Praia",
+   "fases": [
+    {
+     "id": "praia-1",
+     "num": 1,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 62,
+     "dif": 31
+    },
+    {
+     "id": "praia-2",
+     "num": 2,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 67,
+     "dif": 44
+    },
+    {
+     "id": "praia-3",
+     "num": 3,
+     "modo": "arrumar",
+     "luz": "tarde",
+     "itens": 73,
+     "dif": 53
+    },
+    {
+     "id": "praia-4",
+     "num": 4,
+     "modo": "achar",
+     "luz": "dia",
+     "itens": 69,
+     "dif": 36
+    },
+    {
+     "id": "praia-5",
+     "num": 5,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 70,
+     "dif": 55
+    },
+    {
+     "id": "praia-6",
+     "num": 6,
+     "modo": "arrumar",
+     "luz": "noite",
+     "itens": 76,
+     "dif": 60
+    },
+    {
+     "id": "praia-7",
+     "num": 7,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 82,
+     "dif": 71
+    },
+    {
+     "id": "praia-8",
+     "num": 8,
+     "modo": "achar",
+     "luz": "noite",
+     "lanterna": 1,
+     "itens": 70,
+     "dif": 53
+    },
+    {
+     "id": "praia-9",
+     "num": 9,
+     "modo": "arrumar",
+     "luz": "tarde",
+     "itens": 72,
+     "dif": 49
+    },
+    {
+     "id": "praia-10",
+     "num": 10,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 79,
+     "dif": 60
+    },
+    {
+     "id": "praia-11",
+     "num": 11,
+     "modo": "arrumar",
+     "luz": "noite",
+     "itens": 84,
+     "dif": 55
+    },
+    {
+     "id": "praia-12",
+     "num": 12,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 86,
+     "dif": 91
+    }
+   ]
+  },
+  {
+   "id": "padaria",
+   "nome": "Padaria",
+   "fases": [
+    {
+     "id": "padaria-1",
+     "num": 1,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 66,
+     "dif": 38
+    },
+    {
+     "id": "padaria-2",
+     "num": 2,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 71,
+     "dif": 38
+    },
+    {
+     "id": "padaria-3",
+     "num": 3,
+     "modo": "arrumar",
+     "luz": "tarde",
+     "itens": 77,
+     "dif": 50
+    },
+    {
+     "id": "padaria-4",
+     "num": 4,
+     "modo": "achar",
+     "luz": "dia",
+     "itens": 73,
+     "dif": 39
+    },
+    {
+     "id": "padaria-5",
+     "num": 5,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 74,
+     "dif": 54
+    },
+    {
+     "id": "padaria-6",
+     "num": 6,
+     "modo": "arrumar",
+     "luz": "noite",
+     "itens": 80,
+     "dif": 51
+    },
+    {
+     "id": "padaria-7",
+     "num": 7,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 86,
+     "dif": 65
+    },
+    {
+     "id": "padaria-8",
+     "num": 8,
+     "modo": "achar",
+     "luz": "noite",
+     "lanterna": 1,
+     "itens": 74,
+     "dif": 52
+    },
+    {
+     "id": "padaria-9",
+     "num": 9,
+     "modo": "arrumar",
+     "luz": "tarde",
+     "itens": 75,
+     "dif": 47
+    },
+    {
+     "id": "padaria-10",
+     "num": 10,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 83,
+     "dif": 60
+    },
+    {
+     "id": "padaria-11",
+     "num": 11,
+     "modo": "arrumar",
+     "luz": "noite",
+     "itens": 87,
+     "dif": 64
+    },
+    {
+     "id": "padaria-12",
+     "num": 12,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 90,
+     "dif": 95
+    }
+   ]
+  },
+  {
+   "id": "atelie",
+   "nome": "Ateliê",
+   "fases": [
+    {
+     "id": "atelie-1",
+     "num": 1,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 70,
+     "dif": 47
+    },
+    {
+     "id": "atelie-2",
+     "num": 2,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 75,
+     "dif": 45
+    },
+    {
+     "id": "atelie-3",
+     "num": 3,
+     "modo": "arrumar",
+     "luz": "tarde",
+     "itens": 80,
+     "dif": 56
+    },
+    {
+     "id": "atelie-4",
+     "num": 4,
+     "modo": "achar",
+     "luz": "dia",
+     "itens": 77,
+     "dif": 43
+    },
+    {
+     "id": "atelie-5",
+     "num": 5,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 78,
+     "dif": 46
+    },
+    {
+     "id": "atelie-6",
+     "num": 6,
+     "modo": "arrumar",
+     "luz": "noite",
+     "itens": 84,
+     "dif": 67
+    },
+    {
+     "id": "atelie-7",
+     "num": 7,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 90,
+     "dif": 61
+    },
+    {
+     "id": "atelie-8",
+     "num": 8,
+     "modo": "achar",
+     "luz": "noite",
+     "lanterna": 1,
+     "itens": 78,
+     "dif": 61
+    },
+    {
+     "id": "atelie-9",
+     "num": 9,
+     "modo": "arrumar",
+     "luz": "tarde",
+     "itens": 79,
+     "dif": 53
+    },
+    {
+     "id": "atelie-10",
+     "num": 10,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 86,
+     "dif": 60
+    },
+    {
+     "id": "atelie-11",
+     "num": 11,
+     "modo": "arrumar",
+     "luz": "noite",
+     "itens": 91,
+     "dif": 73
+    },
+    {
+     "id": "atelie-12",
+     "num": 12,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 93,
+     "dif": 95
+    }
+   ]
+  },
+  {
+   "id": "junina",
+   "nome": "Festa Junina",
+   "fases": [
+    {
+     "id": "junina-1",
+     "num": 1,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 74,
+     "dif": 39
+    },
+    {
+     "id": "junina-2",
+     "num": 2,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 79,
+     "dif": 49
+    },
+    {
+     "id": "junina-3",
+     "num": 3,
+     "modo": "arrumar",
+     "luz": "tarde",
+     "itens": 84,
+     "dif": 59
+    },
+    {
+     "id": "junina-4",
+     "num": 4,
+     "modo": "achar",
+     "luz": "dia",
+     "itens": 81,
+     "dif": 45
+    },
+    {
+     "id": "junina-5",
+     "num": 5,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 82,
+     "dif": 50
+    },
+    {
+     "id": "junina-6",
+     "num": 6,
+     "modo": "arrumar",
+     "luz": "noite",
+     "itens": 88,
+     "dif": 62
+    },
+    {
+     "id": "junina-7",
+     "num": 7,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 93,
+     "dif": 75
+    },
+    {
+     "id": "junina-8",
+     "num": 8,
+     "modo": "achar",
+     "luz": "noite",
+     "lanterna": 1,
+     "itens": 82,
+     "dif": 62
+    },
+    {
+     "id": "junina-9",
+     "num": 9,
+     "modo": "arrumar",
+     "luz": "tarde",
+     "itens": 83,
+     "dif": 56
+    },
+    {
+     "id": "junina-10",
+     "num": 10,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 90,
+     "dif": 62
+    },
+    {
+     "id": "junina-11",
+     "num": 11,
+     "modo": "arrumar",
+     "luz": "noite",
+     "itens": 95,
+     "dif": 73
+    },
+    {
+     "id": "junina-12",
+     "num": 12,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 97,
+     "dif": 99
+    }
+   ]
+  },
+  {
+   "id": "natal",
+   "nome": "Natal",
+   "fases": [
+    {
+     "id": "natal-1",
+     "num": 1,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 78,
+     "dif": 43
+    },
+    {
+     "id": "natal-2",
+     "num": 2,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 82,
+     "dif": 54
+    },
+    {
+     "id": "natal-3",
+     "num": 3,
+     "modo": "arrumar",
+     "luz": "tarde",
+     "itens": 88,
+     "dif": 60
+    },
+    {
+     "id": "natal-4",
+     "num": 4,
+     "modo": "achar",
+     "luz": "dia",
+     "itens": 85,
+     "dif": 43
+    },
+    {
+     "id": "natal-5",
+     "num": 5,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 86,
+     "dif": 55
+    },
+    {
+     "id": "natal-6",
+     "num": 6,
+     "modo": "arrumar",
+     "luz": "noite",
+     "itens": 91,
+     "dif": 60
+    },
+    {
+     "id": "natal-7",
+     "num": 7,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 97,
+     "dif": 73
+    },
+    {
+     "id": "natal-8",
+     "num": 8,
+     "modo": "achar",
+     "luz": "noite",
+     "lanterna": 1,
+     "itens": 86,
+     "dif": 64
+    },
+    {
+     "id": "natal-9",
+     "num": 9,
+     "modo": "arrumar",
+     "luz": "tarde",
+     "itens": 87,
+     "dif": 53
+    },
+    {
+     "id": "natal-10",
+     "num": 10,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 94,
+     "dif": 66
+    },
+    {
+     "id": "natal-11",
+     "num": 11,
+     "modo": "arrumar",
+     "luz": "noite",
+     "itens": 98,
+     "dif": 77
+    },
+    {
+     "id": "natal-12",
+     "num": 12,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 100,
+     "dif": 91
+    }
+   ]
+  },
+  {
+   "id": "feira",
+   "nome": "Feira",
+   "fases": [
+    {
+     "id": "feira-1",
+     "num": 1,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 82,
+     "dif": 45
+    },
+    {
+     "id": "feira-2",
+     "num": 2,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 86,
+     "dif": 51
+    },
+    {
+     "id": "feira-3",
+     "num": 3,
+     "modo": "arrumar",
+     "luz": "tarde",
+     "itens": 92,
+     "dif": 64
+    },
+    {
+     "id": "feira-4",
+     "num": 4,
+     "modo": "achar",
+     "luz": "dia",
+     "itens": 89,
+     "dif": 48
+    },
+    {
+     "id": "feira-5",
+     "num": 5,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 90,
+     "dif": 52
+    },
+    {
+     "id": "feira-6",
+     "num": 6,
+     "modo": "arrumar",
+     "luz": "noite",
+     "itens": 95,
+     "dif": 61
+    },
+    {
+     "id": "feira-7",
+     "num": 7,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 101,
+     "dif": 81
+    },
+    {
+     "id": "feira-8",
+     "num": 8,
+     "modo": "achar",
+     "luz": "noite",
+     "lanterna": 1,
+     "itens": 90,
+     "dif": 63
+    },
+    {
+     "id": "feira-9",
+     "num": 9,
+     "modo": "arrumar",
+     "luz": "tarde",
+     "itens": 91,
+     "dif": 61
+    },
+    {
+     "id": "feira-10",
+     "num": 10,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 97,
+     "dif": 76
+    },
+    {
+     "id": "feira-11",
+     "num": 11,
+     "modo": "arrumar",
+     "luz": "noite",
+     "itens": 102,
+     "dif": 84
+    },
+    {
+     "id": "feira-12",
+     "num": 12,
+     "modo": "arrumar",
+     "luz": "dia",
+     "itens": 104,
+     "dif": 95
+    }
+   ]
+  }
+ ]
+}
